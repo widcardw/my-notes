@@ -5,9 +5,9 @@ import { remarkCallouts } from '@widcardw/remark-callouts';
 import remarkMath from 'remark-math';
 import rehypeAsciimath from '@widcardw/rehype-asciimath'
 // import remarkWikiLink from '@portaljs/remark-wiki-link'
+import mermaid from 'astro-mermaid'
 
 import { remarkWavedrom } from './src/plugins/wavedrom/remark';
-import { remarkMermaid } from './src/plugins/mermaid/remark';
 import { remarkAsciimath } from './src/plugins/asciimath/am-codeblock';
 
 // https://astro.build/config
@@ -15,9 +15,13 @@ export default defineConfig({
   site: 'https://notes.widcard.win/',
   integrations: [
     // astroCodeSnippets(),
+    mermaid(),
     starlight({
       title: 'Notes',
-      customCss: ['./src/styles/global.css', './src/styles/mermaid.css'],
+      customCss: [
+        './src/styles/global.css', 
+        // './src/styles/mermaid.css',
+      ],
       social: {
         github: 'https://github.com/widcardw/my-notes'
       },
@@ -59,7 +63,6 @@ export default defineConfig({
       remarkAsciimath,
       remarkMath,
       remarkWavedrom,
-      remarkMermaid,
       // remarkWikiLink,
     ],
     rehypePlugins: [(rehypeAsciimath as any)]

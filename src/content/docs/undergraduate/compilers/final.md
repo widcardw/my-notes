@@ -1,6 +1,6 @@
 ---
 title: 期末习题
-layout: ~/layouts/WithMermaid.astro
+
 ---
 
 #### 问答

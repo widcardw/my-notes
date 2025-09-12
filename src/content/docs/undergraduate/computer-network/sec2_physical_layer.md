@@ -1,6 +1,6 @@
 ---
 title: 第 2 章 物理层
-layout: ~/layouts/WithMermaid.astro
+
 ---
 
 ## 2.1. 通信基础

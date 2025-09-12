@@ -1,6 +1,6 @@
 ---
 title: 第 6 章 图
-layout: ~/layouts/WithMermaid.astro
+
 ---
 
 ## 6.1. 图的基本概念

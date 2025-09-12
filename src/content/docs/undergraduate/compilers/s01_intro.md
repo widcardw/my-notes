@@ -1,6 +1,6 @@
 ---
 title: 第 1 章 引论
-layout: ~/layouts/WithMermaid.astro
+
 ---
 
 ## 1.1. 程序设计语言与编译

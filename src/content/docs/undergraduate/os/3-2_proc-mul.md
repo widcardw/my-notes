@@ -1,6 +1,6 @@
 ---
 title: 3.2. 互斥与同步案例
-layout: ~/layouts/WithMermaid.astro
+
 ---
 
 ## 1.  生产者消费者问题

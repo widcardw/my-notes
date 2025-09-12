@@ -1,6 +1,6 @@
 ---
 title: 3.1. 进程互斥与同步
-layout: ~/layouts/WithMermaid.astro
+
 ---
 
 ## 2.3.1 进程同步与进程互斥

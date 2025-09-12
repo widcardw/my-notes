@@ -1,6 +1,6 @@
 ---
 title: 第 5 章 传输层
-layout: ~/layouts/WithMermaid.astro
+
 ---
 
 > [!info] 内容

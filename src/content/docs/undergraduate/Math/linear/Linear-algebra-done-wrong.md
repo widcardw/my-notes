@@ -1,6 +1,6 @@
 ---
 title: Linear Algebra Done Wrong
-layout: ~/layouts/WithMermaid.astro
+
 ---
 
 ## 向量

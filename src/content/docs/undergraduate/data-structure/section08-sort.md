@@ -1,6 +1,6 @@
 ---
 title: 第 8 章 排序
-layout: ~/layouts/WithMermaid.astro
+
 ---
 
 ## 8.1. 基本概念

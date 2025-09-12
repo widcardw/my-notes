@@ -1,6 +1,6 @@
 ---
 title: 第 7 章 输入输出
-layout: ~/layouts/WithMermaid.astro
+
 ---
 
 ## 1. 概述

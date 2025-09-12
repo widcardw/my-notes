@@ -1,6 +1,6 @@
 ---
 title: 第 6 章 应用层
-layout: ~/layouts/WithMermaid.astro
+
 ---
 
 > [!info] 内容

@@ -1,6 +1,6 @@
 ---
 title: NIO
-layout: ~/layouts/WithMermaid.astro
+
 ---
 
 > 课程链接：<https://www.bilibili.com/video/BV1DJ411m7NR>

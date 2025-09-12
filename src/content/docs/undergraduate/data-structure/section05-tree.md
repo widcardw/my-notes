@@ -1,6 +1,6 @@
 ---
 title: 第 5 章 树与二叉树
-layout: ~/layouts/WithMermaid.astro
+
 ---
 
 ## 5.1. 树的基本概念

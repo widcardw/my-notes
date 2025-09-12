@@ -1,6 +1,5 @@
 ---
 title: 6. 文件管理
-layout: ~/layouts/WithMermaid.astro
 ---
 
 ## 0. 文件系统的主要功能

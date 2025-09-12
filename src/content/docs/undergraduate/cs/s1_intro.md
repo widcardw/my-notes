@@ -1,6 +1,6 @@
 ---
 title: 第 1 章 计算机系统概述
-layout: ~/layouts/WithMermaid.astro
+
 ---
 
 > [!quote] 内容

@@ -1,6 +1,6 @@
 ---
 title: 第 5 章 中央处理器
-layout: ~/layouts/WithMermaid.astro
+
 ---
 
 > [!info] 内容

@@ -1,6 +1,6 @@
 ---
 title: 5. 设备管理
-layout: ~/layouts/WithMermaid.astro
+
 ---
 
 ## 0. 设备管理

@@ -5,7 +5,7 @@
 @import './starlight-fix.css';
 
 :root {
-    --font-mono: 'IBM Plex Mono';
+    --sl-font-mono: 'IBM Plex Mono';
 }
 
 [data-theme="dark"] mark {

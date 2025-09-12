@@ -1,6 +1,6 @@
 ---
 title: Netty
-layout: ~/layouts/WithMermaid.astro
+
 ---
 
 ## 传统阻塞 IO 模型

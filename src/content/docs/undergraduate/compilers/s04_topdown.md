@@ -1,6 +1,6 @@
 ---
 title: 第 4 章 自顶向下的语法分析
-layout: ~/layouts/WithMermaid.astro
+
 ---
 
 ## 4.1. 语法分析器的功能

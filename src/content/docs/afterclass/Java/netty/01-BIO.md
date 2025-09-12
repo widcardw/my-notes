@@ -1,6 +1,6 @@
 ---
 title: BIO 介绍
-layout: ~/layouts/WithMermaid.astro
+
 ---
 
 ## 基本介绍
