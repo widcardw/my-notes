@@ -55,7 +55,11 @@ body {
 }
 
 .cm-s-obsidian .HyperMD-codeblock {
-  font-size: 0.85em;
+  font-size: 0.75rem;
+}
+
+.el-pre {
+  font-size: 0.875rem;
 }
 
 .theme-dark  {

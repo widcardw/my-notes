@@ -254,11 +254,42 @@ Dijkstra 算法设置一个集合 $S$ 记录已求得的最短路径的顶点，
 
 ![](./assets/dijkstra-example.excalidraw.png)
 
+```cpp
+void dijkstra()  // 求1号点到n号点的最短路距离
+{
+    memset(dist, 0x3f, sizeof dist);
+    dist[1] = 0;
+    priority_queue<PII, vector<PII>, greater<PII>> heap;
+    heap.push({0, 1});
+
+    while (heap.size())
+    {
+        auto t = heap.top();
+        heap.pop();
+
+        int ver = t.second, distance = t.first;
+
+        if (st[ver]) continue;
+        st[ver] = true;
+
+        for (int i = h[ver]; i != -1; i = ne[i])
+        {
+            int j = e[i];
+            if (dist[j] > dist[ver] + w[i])
+            {
+                dist[j] = dist[ver] + w[i];
+                heap.push({dist[j], j});
+            }
+        }
+    }
+}
+```
+
 #### 2. Floyd 算法求各顶点之间最短路径问题
 
 求所有顶点之间的最短路径问题描述如下：已知一个各边权值均大于 0 的带权有向图，对任意两个顶点 $v_i \ne v_j$，要求求出 $v_i$ 和 $v_j$ 之间的最短路径和最短路径长度。
 
-递推产生一个 $n$ 阶方正序列 $A^{(-1)}, A^{(0)}, \cdots, A^{(k}),\cdots,A^{(n)}$，其中 $A^{(k)}[i][j]$ 表示 $v_i \to v_j$  的路径长度，$k$ 表示绕行第 $k$ 个顶点的运算步骤。
+递推产生一个 $n$ 阶方正序列 $A^{(-1)}, A^{(0)}, \cdots, A^{(k)},\cdots,A^{(n)}$，其中 $A^{(k)}[i][j]$ 表示 $v_i \to v_j$  的路径长度，$k$ 表示绕行第 $k$ 个顶点的运算步骤。
 
 $$
 \begin{aligned}

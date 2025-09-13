@@ -7,9 +7,10 @@
     "fonts"
   ],
   "textFontFamily": "Charter,Songti SC",
-  "monospaceFontFamily": "JetBrains Mono,system-ui",
+  "monospaceFontFamily": "IBM Plex Mono,system-ui",
   "showViewHeader": true,
   "baseFontSize": 18,
   "interfaceFontFamily": "",
-  "translucency": false
+  "translucency": false,
+  "cssTheme": ""
 }

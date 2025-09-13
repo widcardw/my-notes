@@ -20,7 +20,16 @@ export default defineConfig({
       title: 'Notes',
       customCss: [
         './src/styles/global.css', 
-        // './src/styles/mermaid.css',
+      ],
+      head: [
+        {
+          tag: 'script',
+          attrs: {
+            async: true,
+            src: 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7548375161330626',
+            crossorigin: 'anonymous',
+          },
+        },
       ],
       social: {
         github: 'https://github.com/widcardw/my-notes'
