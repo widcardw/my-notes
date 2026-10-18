@@ -6,7 +6,7 @@
     "kbd",
     "fonts"
   ],
-  "textFontFamily": "Charter,Songti SC",
+  "textFontFamily": "Linux Libertine,Songti SC",
   "monospaceFontFamily": "IBM Plex Mono,system-ui",
   "showViewHeader": true,
   "baseFontSize": 18,
