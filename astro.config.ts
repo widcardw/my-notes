@@ -5,11 +5,12 @@ import { remarkMark } from 'remark-mark-highlight';
 import { remarkCallouts } from '@widcardw/remark-callouts';
 import remarkMath from 'remark-math';
 import rehypeAsciimath from '@widcardw/rehype-asciimath'
-// import remarkWikiLink from '@portaljs/remark-wiki-link'
-import mermaid from 'astro-mermaid'
 
 import { remarkWavedrom } from './src/plugins/wavedrom/remark';
 import { remarkAsciimath } from './src/plugins/asciimath/am-codeblock';
+import { remarkWikiLink } from './src/plugins/wiki/remarkWikiLink';
+import { remarkWikiResolve } from './src/plugins/wiki/remarkWikiResolve';
+import { remarkMermaid } from './src/plugins/mermaid/remark';
 
 // https://astro.build/config
 export default defineConfig({
@@ -17,12 +18,11 @@ export default defineConfig({
   // v7 默认改为 'jsx'，会吃掉内联元素间的空白，显式保持旧行为
   compressHTML: true,
   integrations: [
-    // astro-mermaid 2.x 会自动把 remark/rehype 插件合并进下面的 unified processor
-    mermaid(),
     starlight({
       title: 'Notes',
       customCss: [
         './src/styles/global.css',
+        './src/styles/pele.css',
       ],
       head: [
         {
@@ -81,7 +81,11 @@ export default defineConfig({
         remarkAsciimath,
         remarkMath,
         remarkWavedrom,
-        // remarkWikiLink,
+        // Obsidian 的 [[wikilink]]：解析成 mdast wikiLink，再按相对路径 → Starlight 路由
+        [remarkWikiLink, { pathFormat: 'raw', wikiLinkResolver: (target: string) => [target] }],
+        remarkWikiResolve,
+        // 构建期用 Pele 把 mermaid 代码块渲染成内联 SVG（Obsidian 同款渲染器）
+        remarkMermaid,
       ],
       rehypePlugins: [(rehypeAsciimath as any)],
     }),

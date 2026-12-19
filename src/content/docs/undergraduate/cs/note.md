@@ -184,7 +184,7 @@ assign if_id_bubble = IF_flush;
 
 ##### 3.2.1. 编写 `forward_unit` 模块
 
-为解决数据冒险中 ALU 的多个输入，采用 `forward_unit` 生成多路选择[[#^data-hazard]]
+为解决数据冒险中 ALU 的多个输入，采用 `forward_unit` 生成多路选择[[#3.1. 连续需要用到同一个寄存器的数据冒险]]
 
 ```verilog
 output [1:0] forward_a;

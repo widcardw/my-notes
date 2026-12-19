@@ -16,8 +16,6 @@
     "@astrojs/markdown-remark": "^7.3.3",
     "@astrojs/starlight": "^0.42.6",
     "astro": "^7.4.0",
-    "astro-mermaid": "^2.1.0",
-    "mermaid": "^11.11.0",
     "sharp": "^0.35.5"
   },
   "devDependencies": {
@@ -27,6 +25,8 @@
     "remark-mark-highlight": "^0.1.1",
     "remark-math": "^6.0.0",
     "unified": "^11.0.5",
-    "unist-util-visit": "^5.0.0"
+    "unist-util-visit": "^5.0.0",
+    "github-slugger": "^2.0.0",
+    "pele": "^1.13.0"
   }
 }

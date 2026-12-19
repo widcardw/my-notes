@@ -369,7 +369,7 @@ $$
 > | ,   | $\doteq$ |           |            |            |
 > | i   |          |           | $\gtrdot$  |            |
 > 
-> 由 [[undergraduate/compilers/s05_downtop#3 Martin 算法]] ，画图，可以得到下面的结果
+> 由 [[s05_downtop#3. Martin 算法]] ，画图，可以得到下面的结果
 > 
 > ![](./assets/comxhjfyujkp.svg)
 

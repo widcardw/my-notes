@@ -1,0 +1,28 @@
+/*
+ * Mermaid diagrams are rendered at build time by Pele, the renderer Obsidian uses:
+ * https://github.com/obsidianmd/pele
+ * Pele reads its palette from CSS variables, so the same SVG works in both themes.
+ */
+:root {
+  --pele-bg: transparent;
+  --pele-fg: var(--sl-color-text);
+  --pele-line: var(--sl-color-gray-2);
+  --pele-muted: var(--sl-color-gray-3);
+  --pele-surface: var(--sl-color-gray-6);
+  --pele-surface-alt: var(--sl-color-gray-5);
+  --pele-border: var(--sl-color-gray-4);
+  --pele-accent: var(--sl-color-accent);
+  --pele-radius: 6px;
+  --pele-font: var(--sl-font, var(--sl-font-system));
+  --pele-font-mono: var(--sl-font-mono, var(--sl-font-system-mono));
+}
+
+.pele-diagram {
+  margin: 1.5em 0;
+  overflow-x: auto;
+}
+
+.pele-diagram svg {
+  display: block;
+  margin: 0 auto;
+}

@@ -6,7 +6,7 @@ title: VirtualBox 安装最小 CentOS 后的事项
 
 最小化安装由于什么都没有，包括虚拟机增强插件，不能直接粘贴，所以只能手动把所有的依赖都装上。
 
-如果是 VMWare 安装的，应该也类似，更多的内容还是见[[undergraduate/pratice/c1|实训第一次课]]吧。
+如果是 VMWare 安装的，应该也类似，更多的内容还是见[[../../undergraduate/pratice/c1|实训第一次课]]吧。
 
 ## 2. 换源
 
