@@ -32,3 +32,4 @@ src/content/docs/.obsidian/graph.json
 src/content/docs/public/plba
 .npmrc
 .workbuddy-ai/
+.quiet/

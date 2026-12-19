@@ -1,5 +1,6 @@
-# Torch 基本知识
-
+---
+title: Torch 基本知识
+---
 ## torch.nn
 
 ### functional
@@ -115,10 +116,10 @@ node_type, edge_type = data.metadata()
 
 描述同质图的数据
 
--   **x** ([_torch.Tensor_](https://pytorch.org/docs/master/tensors.html#torch.Tensor "(in PyTorch vmaster (2.1.0a0+git78ad800 ))")_,_ _optional_) – Node feature matrix with shape `[num_nodes, num_node_features]`. (default: [`None`](https://docs.python.org/3/library/constants.html#None "(in Python v3.11)"))
--   **edge_index** (_LongTensor__,_ _optional_) – Graph connectivity in COO format with shape `[2, num_edges]`. (default: [`None`](https://docs.python.org/3/library/constants.html#None "(in Python v3.11)"))
--   **edge_attr** ([_torch.Tensor_](https://pytorch.org/docs/master/tensors.html#torch.Tensor "(in PyTorch vmaster (2.1.0a0+git78ad800 ))")_,_ _optional_) – Edge feature matrix with shape `[num_edges, num_edge_features]`. (default: [`None`](https://docs.python.org/3/library/constants.html#None "(in Python v3.11)"))
--   **y** ([_torch.Tensor_](https://pytorch.org/docs/master/tensors.html#torch.Tensor "(in PyTorch vmaster (2.1.0a0+git78ad800 ))")_,_ _optional_) – Graph-level or node-level ground-truth labels with arbitrary shape. (default: [`None`](https://docs.python.org/3/library/constants.html#None "(in Python v3.11)"))
+- **x** ([_torch.Tensor_](https://pytorch.org/docs/master/tensors.html#torch.Tensor "(in PyTorch vmaster (2.1.0a0+git78ad800 ))")_,_ _optional_) – Node feature matrix with shape `[num_nodes, num_node_features]`. (default: [`None`](https://docs.python.org/3/library/constants.html#None "(in Python v3.11)"))
+- **edge_index** (_LongTensor__,_ _optional_) – Graph connectivity in COO format with shape `[2, num_edges]`. (default: [`None`](https://docs.python.org/3/library/constants.html#None "(in Python v3.11)"))
+- **edge_attr** ([_torch.Tensor_](https://pytorch.org/docs/master/tensors.html#torch.Tensor "(in PyTorch vmaster (2.1.0a0+git78ad800 ))")_,_ _optional_) – Edge feature matrix with shape `[num_edges, num_edge_features]`. (default: [`None`](https://docs.python.org/3/library/constants.html#None "(in Python v3.11)"))
+- **y** ([_torch.Tensor_](https://pytorch.org/docs/master/tensors.html#torch.Tensor "(in PyTorch vmaster (2.1.0a0+git78ad800 ))")_,_ _optional_) – Graph-level or node-level ground-truth labels with arbitrary shape. (default: [`None`](https://docs.python.org/3/library/constants.html#None "(in Python v3.11)"))
 
 ## 训练和测试一般的写法
 
@@ -173,7 +174,7 @@ def split_sets_to_binary(data_pkl: str):
 	random.seed(1919810)
 	random.shuffle(data)
 	validate_data, train_data = data[:1000], data[1000:]
-	
+
 	with open('./dataset/train.pkl', 'wb') as f_train,
 	     open('./dataset/validate.pkl', 'wb') as f_validate:
 	     pickle.dump(train_data, f_train)
@@ -218,15 +219,14 @@ def mean_err(model, val_loader, device):
 
 ### 线性回归和逻辑斯蒂回归
 
-|                          | Logistic Regression                                                                                                    | Linear Regression                                                                                                          |
-| ------------------------ | ---------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| Function set             | $\displaystyle{ f _{ w , b } \left( x \right) = \sigma \left( \sum _{ i } w _{ i } x _{ i } + b \right) }$                                                                                | $\displaystyle{ f _{ w , b } = \sum _{ i } w _{ i } x _{ i } + b }$                                                                                              |
-| Output                   | $[0, 1]$                                                                                                               | Any value                                                                                                                  |
-| Goodness <br>of function | Training data: $\displaystyle{ \left( x ^{ n } , \hat{ y } ^{ n } \right) }$  <br>$\displaystyle{ \hat{ y } ^{ n } }$: 1 for Class 1, 0 for Class 2 <br> $\displaystyle{ L \left( f \right) = \sum _{ n } C \left( f \left( x ^{ n } \right) , \hat{ y } ^{ n } \right) }$ | Training data: $\displaystyle{ \left( x ^{ n } , \hat{ y } ^{ n } \right) }$ <br>                $\displaystyle{ \hat{ y } ^{ n } }$: a real number<br> $\displaystyle{ L \left( f \right) = \frac{ 1 }{ 2 } \sum _{ n } \left( f \left( x ^{ n } \right) - \hat{ y } ^{ n } \right) ^{ 2 } }$ |
-| Find the best fn         | $\displaystyle{ w _{ i } \leftarrow w _{ i } - \eta \sum _{ n } - \left( \hat{ y } ^{ n } - f _{ w , b } \left( x ^{ n } \right) \right) x _{ i } ^{ n } }$                                                              | The same                                                                                                                   |
+|                      | Logistic Regression                                                                                                                                                                                                                                                      | Linear Regression                                                                                                                                                                                                                                                                            |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Function set         | $\displaystyle{ f _{ w , b } \left( x \right) = \sigma \left( \sum _{ i } w _{ i } x _{ i } + b \right) }$                                                                                                                                                             | $\displaystyle{ f _{ w , b } = \sum _{ i } w _{ i } x _{ i } + b }$                                                                                                                                                                                                                        |
+| Output               | $[0, 1]$                                                                                                                                                                                                                                                               | Any value                                                                                                                                                                                                                                                                                    |
+| Goodness of function | Training data: $\displaystyle{ \left( x ^{ n } , \hat{ y } ^{ n } \right) }$  $\displaystyle{ \hat{ y } ^{ n } }$: 1 for Class 1, 0 for Class 2  $\displaystyle{ L \left( f \right) = \sum _{ n } C \left( f \left( x ^{ n } \right) , \hat{ y } ^{ n } \right) }$ | Training data: $\displaystyle{ \left( x ^{ n } , \hat{ y } ^{ n } \right) }$                 $\displaystyle{ \hat{ y } ^{ n } }$: a real number $\displaystyle{ L \left( f \right) = \frac{ 1 }{ 2 } \sum _{ n } \left( f \left( x ^{ n } \right) - \hat{ y } ^{ n } \right) ^{ 2 } }$ |
+| Find the best fn     | $\displaystyle{ w _{ i } \leftarrow w _{ i } - \eta \sum _{ n } - \left( \hat{ y } ^{ n } - f _{ w , b } \left( x ^{ n } \right) \right) x _{ i } ^{ n } }$                                                                                                            | The same                                                                                                                                                                                                                                                                                     |
 
-
-> [!tip] Cross Entropy
+> [!tip] 💡 Cross Entropy
 > $\displaystyle{ C \left( f \left( x ^{ n } \right) , \hat{ y } ^{ n } \right) = - \left[ \hat{ y } ^{ n } \ln f \left( x ^{ n } \right) + \left( 1 - \hat{ y } ^{ n } \right) \ln \left( 1 - f \left( x ^{ n } \right) \right) \right] }$
 
 $$
