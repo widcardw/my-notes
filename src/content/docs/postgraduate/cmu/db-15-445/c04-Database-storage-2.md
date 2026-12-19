@@ -16,7 +16,7 @@ DBMS 只保存日志记录，不在页中保存元组。
 | --- | ------------------- | ----- |
 | 1   | INSERT id=1, val=1  | id=1  |
 | 2   | INSERT id=2, val=b  |       |
-| 3   | DELETE id=4         | id=4  | 
+| 3   | DELETE id=4         | id=4  |
 | 4   | INSERT id=3, val=c  |       |
 | 5   | UPDATE val=X (id=3) | id=3  |
 | 6   | UPDATE val=Y (id=2) | id=2  |

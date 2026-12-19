@@ -2,9 +2,7 @@
   "accentColor": "",
   "theme": "system",
   "enabledCssSnippets": [
-    "code-highlight",
-    "kbd",
-    "fonts"
+    "kbd"
   ],
   "textFontFamily": "Linux Libertine,Songti SC",
   "monospaceFontFamily": "IBM Plex Mono,system-ui",
@@ -12,5 +10,6 @@
   "baseFontSize": 18,
   "interfaceFontFamily": "",
   "translucency": false,
-  "cssTheme": ""
+  "cssTheme": "",
+  "showRibbon": true
 }

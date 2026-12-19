@@ -54,14 +54,14 @@ Uniquely identifies a single tuple.
 | id  | name          | year | country |
 | --- | ------------- | ---- | ------- |
 | 123 | Wu-Tang       | 1992 | USA     |
-| 456 | Notorious BIG | 1992 | USA     | 
+| 456 | Notorious BIG | 1992 | USA     |
 
 **Album** (<u>id</u>, name, artist, year)
 
 | id  | name              | ~~artists~~ | year |
-| --- | ----------------- | ------- | ---- |
+| --- | ----------------- | ----------- | ---- |
 | 11  | Enter the Wu-Tang | ~~123~~     | 1993 |
-| 22  | St.Ides Mix Tape  | ~~???~~     | 1994 | 
+| 22  | St.Ides Mix Tape  | ~~???~~     | 1994 |
 
 Create a new Table: **ArtistAlbum** (<u>artist_id</u>, <u>album_id</u>), the ids will be linked to the previous tables.
 
@@ -69,7 +69,7 @@ Create a new Table: **ArtistAlbum** (<u>artist_id</u>, <u>album_id</u>), the ids
 | --------- | -------- |
 | 123       | 11       |
 | 123       | 22       |
-| 456       | 22       | 
+| 456       | 22       |
 
 ## Data Manipulation Languages (DML)
 
@@ -155,7 +155,7 @@ Syntax: $(R |><| S)$
 | ---- | ---- |
 | a1   | 101  |
 | a2   | 102  |
-| a3   | 103  | 
+| a3   | 103  |
 
 **S** (a_id, b_id)
 
@@ -163,13 +163,13 @@ Syntax: $(R |><| S)$
 | ---- | ---- |
 | a3   | 103  |
 | a4   | 104  |
-| a5   | 105  | 
+| a5   | 105  |
 
 $R |><| S$
 
 | a_id | b_id |
 | ---- | ---- |
-| a3   | 103  | 
+| a3   | 103  |
 
 
 
